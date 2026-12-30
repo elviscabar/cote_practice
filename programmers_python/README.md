@@ -1,10 +1,10 @@
-# [level 0] 컨트롤 제트 - 120853 
+# [level 0] 종이 자르기 - 120922 
 
-[문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/120853) 
+[문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/120922) 
 
 ### 성능 요약
 
-메모리: 11.3 MB, 시간: 0.02 ms, 언어: Python3
+메모리: 11.4 MB, 시간: 0.00 ms, 언어: Python3
 
 ### 구분
 
@@ -16,6 +16,6 @@
 
 ### 제출 일자
 
-2026년 12월 30일 18:37:00
+2026년 12월 30일 18:46:30
 
 > 출처: 프로그래머스 코딩 테스트 연습, https://school.programmers.co.kr/learn/challenges
