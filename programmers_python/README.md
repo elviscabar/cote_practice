@@ -1,14 +1,14 @@
-# [level 2] 멀리 뛰기 - 12914 
+# [level 0] 양꼬치 - 120830 
 
-[문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/12914) 
+[문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/120830) 
 
 ### 성능 요약
 
-메모리: 11.3 MB, 시간: 0.21 ms, 언어: Python3
+메모리: 11.3 MB, 시간: 0.00 ms, 언어: Python3
 
 ### 구분
 
-코딩테스트 연습 > 연습문제
+코딩테스트 연습 > 코딩테스트 입문
 
 ### 채점결과
 
@@ -16,6 +16,6 @@
 
 ### 제출 일자
 
-2026년 12월 16일 14:19:00
+2026년 12월 30일 18:34:31
 
 > 출처: 프로그래머스 코딩 테스트 연습, https://school.programmers.co.kr/learn/challenges
